@@ -8,6 +8,13 @@ business working at all.
 
 ---
 
+### Machine Learning & Systems
+
+| | |
+|---|---|
+| **[LazyLora](https://github.com/heyobi/LazyLora)** · Python / C | Out-of-core LoRA fine-tuning engine for 2.78T parameter MoE models (Kimi K3) on an 8 GB RAM laptop. Streams 1.56 TB of weights layer-by-layer from disk; forward pass verified numerically against an independent C implementation across all 93 layers. |
+| **[flysoul](https://github.com/heyobi/flysoul)** · Python | A 2,328-neuron circuit built from the 2026 Google Research / HHMI Janelia whole-CNS Drosophila connectome, driving a closed-loop agent against Dark Souls 3 boss encounters with spiking plasticity and reinforcement learning. |
+
 ### Databases & PostgreSQL
 
 | | |
