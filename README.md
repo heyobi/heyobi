@@ -8,6 +8,12 @@ business working at all.
 
 ---
 
+### On the App Store
+
+| | |
+|---|---|
+| **[Pocket Distro](https://github.com/pocketdistro/pocketdistro)** · C / Swift | Real, unmodified Linux distributions on a stock iPhone and iPad, from the App Store: Debian, AlmaLinux, Fedora, Ubuntu, Rocky Linux, openSUSE, Alpine and Arch Linux ARM, with their own package managers. An AArch64 interpreter and a Linux system-call layer run inside the app (iOS allows no JIT); AlmaLinux's `dnf` starts in 0.4 s on a phone through ahead-of-time translated libraries and a saved-process fast start, each checked against the interpreter's output. Engine: [apk-on-iphone](https://github.com/heyobi/apk-on-iphone). [App Store](https://apps.apple.com/app/id6838355342) · [pocketdistro.com](https://pocketdistro.com) |
+
 ### Machine Learning & Systems
 
 | | |
